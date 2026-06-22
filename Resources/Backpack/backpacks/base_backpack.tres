@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Backpack" format=3 uid="uid://c4p227va778p3"]
+
+[ext_resource type="Script" uid="uid://dpoiqymfq0c1p" path="res://Resources/Backpack/backpack.gd" id="1_hlwho"]
+
+[resource]
+script = ExtResource("1_hlwho")
+storageSize = 12
+metadata/_custom_type_script = "uid://dpoiqymfq0c1p"

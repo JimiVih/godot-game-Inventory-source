@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Item_data" format=3 uid="uid://v4hi7iqx40iv"]
+
+[ext_resource type="Script" uid="uid://d1bf40u10pd2m" path="res://Resources/Item/item_data.gd" id="1_74ulb"]
+[ext_resource type="Texture2D" uid="uid://bfpe3y584jktx" path="res://Graphics/spritesformuske/relicsprites.png" id="1_uft30"]
+
+[resource]
+script = ExtResource("1_74ulb")
+icon = ExtResource("1_uft30")
+metadata/_custom_type_script = "uid://d1bf40u10pd2m"

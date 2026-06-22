@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://torx32kjono3"]
+
+[ext_resource type="PackedScene" uid="uid://brg2anfn3hqip" path="res://Scenes/player.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://chhqij2t7h4xd" path="res://Scenes/item.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://21ggb0bgpwfs" path="res://Scenes/inventory.tscn" id="3_8gbba"]
+
+[node name="Main" type="Node2D" unique_id=889870817]
+
+[node name="Player" parent="." unique_id=2053209526 instance=ExtResource("1_jjgbg")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=610215591]
+
+[node name="Item" parent="." unique_id=358572096 instance=ExtResource("2_bo1nx")]
+position = Vector2(307, -59)
+
+[node name="Item2" parent="." unique_id=1081016983 instance=ExtResource("2_bo1nx")]
+position = Vector2(306, 44)
+
+[node name="Item3" parent="." unique_id=812174870 instance=ExtResource("2_bo1nx")]
+position = Vector2(239, -120)
+
+[node name="Item4" parent="." unique_id=615739494 instance=ExtResource("2_bo1nx")]
+position = Vector2(222, 36)
+
+[node name="Inventory" parent="." unique_id=306101725 instance=ExtResource("3_8gbba")]
+z_index = 10
+isPlayer = true

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CharacterStats" format=3 uid="uid://lvw2b41w82d0"]
+
+[ext_resource type="Script" uid="uid://xlyt6306gl0h" path="res://Resources/Character/characterStats.gd" id="1_djjr4"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_djjr4")
+speed = 125
+metadata/_custom_type_script = "uid://xlyt6306gl0h"

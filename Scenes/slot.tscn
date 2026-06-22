@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ia5s8lx2pwdo"]
+
+[ext_resource type="Texture2D" uid="uid://dwo2pn1yvw0at" path="res://Graphics/spritesformuske/AbilityUncommon.png" id="1_luhj6"]
+[ext_resource type="Script" uid="uid://bfhho6ho1ub6a" path="res://Scripts/slot_manager.gd" id="2_12ej0"]
+
+[node name="Slot" type="TextureRect" unique_id=1516734136]
+texture_filter = 1
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_luhj6")
+script = ExtResource("2_12ej0")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1298853975]
+position = Vector2(4, 3)
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 32, 32)
